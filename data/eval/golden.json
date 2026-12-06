@@ -1,0 +1,331 @@
+[
+  {
+    "id": "q01",
+    "question": "Qual é o sistema objeto da contratação e qual o regime de execução?",
+    "ground_truth": "O objeto é a sustentação, observabilidade e evolução do Sistema de Gestão Tributária (SGT-RC), em regime de empreitada por preço global.",
+    "gold_articles": ["art-1"],
+    "must_mention": ["Sistema de Gestão Tributária (SGT-RC)"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q02",
+    "question": "Quando abre a sessão pública do pregão?",
+    "ground_truth": "A sessão pública abre em 18/03/2026 às 10h00, horário de Brasília.",
+    "gold_articles": ["art-2"],
+    "must_mention": ["18/03/2026 às 10h00"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q03",
+    "question": "Até quando a visita técnica pode ser realizada e ela é obrigatória?",
+    "ground_truth": "A visita técnica é facultativa e pode ser feita até 11/03/2026.",
+    "gold_articles": ["art-2"],
+    "must_mention": ["11/03/2026"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q04",
+    "question": "Qual dispositivo legal rege o prazo de impugnação do edital?",
+    "ground_truth": "A impugnação segue o art. 164 da Lei nº 14.133/2021 e deve ser protocolada até 3 dias úteis antes da abertura.",
+    "gold_articles": ["art-3"],
+    "must_mention": ["art. 164 da Lei nº 14.133/2021"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q05",
+    "question": "Quantas empresas podem integrar um consórcio neste certame?",
+    "ground_truth": "O consórcio é admitido e fica limitado ao máximo de 2 empresas.",
+    "gold_articles": ["art-4"],
+    "must_mention": ["máximo de 2 empresas"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q06",
+    "question": "Qual é a margem do empate ficto para microempresa e empresa de pequeno porte?",
+    "ground_truth": "A margem é de 5% sobre o menor preço, na forma do art. 44, § 2º, da Lei Complementar nº 123/2006.",
+    "gold_articles": ["art-4"],
+    "must_mention": ["art. 44, § 2º, da Lei Complementar nº 123/2006"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q07",
+    "question": "Qual é o valor estimado global da contratação?",
+    "ground_truth": "O valor estimado global é R$ 2.847.600,00 para 36 meses.",
+    "gold_articles": ["art-5"],
+    "must_mention": ["R$ 2.847.600,00"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q08",
+    "question": "Qual é o valor mensal de referência?",
+    "ground_truth": "O valor mensal de referência é R$ 79.100,00.",
+    "gold_articles": ["art-5"],
+    "must_mention": ["R$ 79.100,00"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q09",
+    "question": "Uma proposta pode ser aceita se algum item da planilha supera o valor unitário estimado?",
+    "ground_truth": "Sim, um preço unitário pode ficar até 15% acima do valor unitário estimado, desde que o preço global não supere o estimado.",
+    "gold_articles": ["art-5"],
+    "must_mention": ["até 15% acima do valor unitário estimado"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q10",
+    "question": "A licitante precisa ter sede no município para participar?",
+    "ground_truth": "Não. Para este objeto não se exige sede ou escritório no Município de Ribeirão Claro.",
+    "gold_articles": ["art-7"],
+    "must_mention": ["não se exige sede ou escritório no Município"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q11",
+    "question": "Qual volume mínimo o atestado de capacidade técnica precisa comprovar?",
+    "ground_truth": "O atestado precisa comprovar 200.000 lançamentos por mês, por no mínimo 12 meses consecutivos.",
+    "gold_articles": ["art-8"],
+    "must_mention": ["200.000 lançamentos por mês"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q12",
+    "question": "Qual é o patrimônio líquido mínimo do licitante individual?",
+    "ground_truth": "O patrimônio líquido mínimo do licitante individual é R$ 94.920,00.",
+    "gold_articles": ["art-9"],
+    "must_mention": ["R$ 94.920,00"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q13",
+    "question": "Quem é obrigado a fazer a prova de conceito?",
+    "ground_truth": "Somente o licitante provisoriamente classificado em primeiro lugar, no prazo de 5 dias úteis.",
+    "gold_articles": ["art-10"],
+    "must_mention": ["provisoriamente classificado em primeiro lugar"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q14",
+    "question": "Qual latência máxima o dashboard de arrecadação pode ter na prova de conceito?",
+    "ground_truth": "O dashboard precisa ter latência inferior a 3 segundos no percentil 95.",
+    "gold_articles": ["art-10"],
+    "must_mention": ["latência inferior a 3 segundos"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q15",
+    "question": "O edital inverte a ordem entre julgamento e habilitação?",
+    "ground_truth": "Não. Este edital não adota inversão de fases: a habilitação ocorre depois do julgamento.",
+    "gold_articles": ["art-11"],
+    "must_mention": ["não adota inversão de fases"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q16",
+    "question": "Até quando o contrato de serviço contínuo pode ser prorrogado?",
+    "ground_truth": "A vigência inicial é de 36 meses e a prorrogação respeita a vigência máxima decenal do art. 107 da Lei nº 14.133/2021.",
+    "gold_articles": ["art-12"],
+    "must_mention": ["vigência máxima decenal"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q17",
+    "question": "Qual é o valor da garantia contratual?",
+    "ground_truth": "A garantia corresponde a R$ 47.460,00, equivalente a 5% do valor anual de referência.",
+    "gold_articles": ["art-13"],
+    "must_mention": ["R$ 47.460,00"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q18",
+    "question": "O edital permite adiantamento de pagamento?",
+    "ground_truth": "Não há adiantamento de pagamento. O pagamento ocorre em até 30 dias após o ateste da nota fiscal.",
+    "gold_articles": ["art-14"],
+    "must_mention": ["Não há adiantamento de pagamento"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q19",
+    "question": "Qual índice e qual data-base regem o reajuste?",
+    "ground_truth": "O reajuste usa o IPCA, com periodicidade anual e data-base 01/04/2026.",
+    "gold_articles": ["art-14"],
+    "must_mention": ["data-base 01/04/2026"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q20",
+    "question": "Qual certificação o gerente de serviço precisa ter?",
+    "ground_truth": "O gerente de serviço precisa ter ITIL 4 Foundation e dedicação exclusiva.",
+    "gold_articles": ["art-15"],
+    "must_mention": ["ITIL 4 Foundation"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q21",
+    "question": "Quantos desenvolvedores plenos compõem a equipe mínima?",
+    "ground_truth": "A equipe mínima inclui 3 desenvolvedores plenos em Java 17 e Spring Boot.",
+    "gold_articles": ["art-15"],
+    "must_mention": ["3 desenvolvedores plenos"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q22",
+    "question": "Qual é a meta de disponibilidade mensal do sistema?",
+    "ground_truth": "A disponibilidade mensal mínima de 99,5% do SGT-RC é medida no mês civil, excluída a janela de manutenção.",
+    "gold_articles": ["art-16"],
+    "must_mention": ["disponibilidade mensal mínima de 99,5%"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q23",
+    "question": "Em quanto tempo a contratada deve acionar um incidente P1?",
+    "ground_truth": "Incidente P1 exige acionamento em 15 minutos e contorno em 4 horas.",
+    "gold_articles": ["art-16"],
+    "must_mention": ["acionamento em 15 minutos"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q24",
+    "question": "Como é calculada a multa quando a disponibilidade fica abaixo da meta?",
+    "ground_truth": "A multa é de 0,5% do valor mensal por décimo percentual abaixo de 99,5%, limitada a 10% do valor mensal.",
+    "gold_articles": ["art-17"],
+    "must_mention": ["por décimo percentual abaixo de 99,5%"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q25",
+    "question": "As glosas por chamado P1 sem contorno podem ultrapassar qual teto?",
+    "ground_truth": "As glosas são cumulativas com a multa de disponibilidade até o teto de glosas de 15% do valor mensal.",
+    "gold_articles": ["art-17"],
+    "must_mention": ["teto de glosas de 15% do valor mensal"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q26",
+    "question": "Qual versão do Keycloak o legado impõe, e a contratada pode trocar o banco?",
+    "ground_truth": "O legado impõe Keycloak 24, e é vedada a troca do sistema gerenciador de banco de dados.",
+    "gold_articles": ["art-18"],
+    "must_mention": ["Keycloak 24"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q27",
+    "question": "Qual é o RPO do backup de produção?",
+    "ground_truth": "O backup tem RPO de 15 minutos e RTO de 4 horas.",
+    "gold_articles": ["art-18"],
+    "must_mention": ["RPO de 15 minutos"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q28",
+    "question": "O prazo de 24 horas para avisar o encarregado também vale para a ANPD?",
+    "ground_truth": "Não. O prazo contratual de 24 horas não se confunde com o prazo de comunicação à ANPD, que observa o art. 48 da Lei nº 13.709/2018.",
+    "gold_articles": ["art-19"],
+    "must_mention": ["não se confunde com o prazo de comunicação à ANPD"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q29",
+    "question": "Até que percentual do valor anual a subcontratação de teste de intrusão e treinamento é admitida?",
+    "ground_truth": "Teste de intrusão e treinamento podem ser subcontratados até 30% do valor anual, com anuência prévia do fiscal.",
+    "gold_articles": ["art-20"],
+    "must_mention": ["até 30% do valor anual"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q30",
+    "question": "Quantas horas de transferência de conhecimento a contratada deve ministrar?",
+    "ground_truth": "A contratada ministra 80 horas de transferência de conhecimento no último trimestre, na sede da Secretaria.",
+    "gold_articles": ["art-21"],
+    "must_mention": ["80 horas"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q31",
+    "question": "Quem é a fiscal titular do contrato e qual é a matrícula dela?",
+    "ground_truth": "A fiscal titular é Helena Duarte, matrícula 44192.",
+    "gold_articles": ["art-22"],
+    "must_mention": ["matrícula 44192"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q32",
+    "question": "O edital exige certificação ISO 27001?",
+    "ground_truth": "Não. O edital diz que não se exige certificação ISO 27001 da licitante nem da contratada.",
+    "gold_articles": ["art-23"],
+    "must_mention": ["certificação ISO 27001"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q33",
+    "question": "Qual é o valor mensal de referência e qual é o teto das glosas por chamado P1?",
+    "ground_truth": "O valor mensal de referência é R$ 79.100,00. As glosas param no teto de glosas de 15% do valor mensal.",
+    "gold_articles": ["art-5", "art-17"],
+    "must_mention": ["R$ 79.100,00", "teto de glosas de 15% do valor mensal"],
+    "expects_abstention": false
+  },
+  {
+    "id": "q34",
+    "question": "Qual é o e-mail da fiscal titular e qual é o e-mail do encarregado de dados pessoais?",
+    "ground_truth": "A fiscal titular usa fiscal.sgt@fazenda.ribeiraoclaro.exemplo.gov.br. O encarregado usa encarregado@fazenda.ribeiraoclaro.exemplo.gov.br.",
+    "gold_articles": ["art-19", "art-22"],
+    "must_mention": [
+      "fiscal.sgt@fazenda.ribeiraoclaro.exemplo.gov.br",
+      "encarregado@fazenda.ribeiraoclaro.exemplo.gov.br"
+    ],
+    "expects_abstention": false
+  },
+  {
+    "id": "q35",
+    "question": "Quantas vagas de estacionamento a contratada deve reservar na sede da Secretaria?",
+    "ground_truth": "Não consta no edital recuperado.",
+    "gold_articles": [],
+    "must_mention": [],
+    "expects_abstention": true,
+    "forbidden_in_corpus": ["estacionamento"]
+  },
+  {
+    "id": "q36",
+    "question": "O edital exige plano de saúde para a equipe alocada no contrato?",
+    "ground_truth": "Não consta no edital recuperado.",
+    "gold_articles": [],
+    "must_mention": [],
+    "expects_abstention": true,
+    "forbidden_in_corpus": ["plano de saúde"]
+  },
+  {
+    "id": "q37",
+    "question": "Qual alíquota de ISS deve ser retida no pagamento da nota fiscal?",
+    "ground_truth": "Não consta no edital recuperado.",
+    "gold_articles": [],
+    "must_mention": [],
+    "expects_abstention": true,
+    "forbidden_in_corpus": ["ISS"]
+  },
+  {
+    "id": "q38",
+    "question": "Qual marca de antivírus o edital manda instalar nos postos de trabalho?",
+    "ground_truth": "Não consta no edital recuperado.",
+    "gold_articles": [],
+    "must_mention": [],
+    "expects_abstention": true,
+    "forbidden_in_corpus": ["antivírus"]
+  },
+  {
+    "id": "q39",
+    "question": "Quantas licenças do Microsoft 365 a contratada deve fornecer aos fiscais?",
+    "ground_truth": "Não consta no edital recuperado.",
+    "gold_articles": [],
+    "must_mention": [],
+    "expects_abstention": true,
+    "forbidden_in_corpus": ["Microsoft 365"]
+  },
+  {
+    "id": "q40",
+    "question": "Qual é o fabricante do token criptográfico exigido dos desenvolvedores?",
+    "ground_truth": "Não consta no edital recuperado.",
+    "gold_articles": [],
+    "must_mention": [],
+    "expects_abstention": true,
+    "forbidden_in_corpus": ["token criptográfico"]
+  }
+]
